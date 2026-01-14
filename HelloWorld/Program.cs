@@ -1,4 +1,9 @@
-﻿namespace HelloWorld
+﻿/*Abel Doyle
+2265
+4th Semester
+HelloWorld
+https://github.com/abeldoyl/HelloWorld.git */
+namespace HelloWorld
 {
     internal class Program
     {
